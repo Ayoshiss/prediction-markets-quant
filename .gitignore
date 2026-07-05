@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints
+.jupyter/
+
+# Data (large, potentially private)
+data/*
+!data/.gitkeep
+
+# Trading log (personal, keep private locally)
+trading_log/*.csv
+trading_log/*.xlsx
+trading_log/*.json
+!trading_log/.gitkeep
+!trading_log/README.md
+
+# API keys and secrets
+.env
+.env.local
+*.key
+config.local.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution
+dist/
+build/
+*.egg-info/
